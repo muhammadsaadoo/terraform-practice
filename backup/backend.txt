@@ -1,0 +1,13 @@
+terraform {
+  backend "s3" {
+    bucket       = "interpay-terraform-statefile-bucket"
+    key          = "terraform-practice/dev/terraform.tfstate"
+    region       = "ap-southeast-2"
+    encrypt      = true
+    use_lockfile = true
+  }
+}
+
+commands
+terraform init -reconfigure -backend-config="dev.s3.tfbackend"
+ terraform destroy -var-file="dev.tfvars"  

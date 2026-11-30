@@ -1,0 +1,6 @@
+bucket       = "interpay-terraform-statefile-bucket"
+key          = "terraform-practice/dev/terraform.tfstate"
+region       = "ap-southeast-2"
+encrypt      = true
+use_lockfile = true
+profile      = "terraform-lab"
